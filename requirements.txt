@@ -1,0 +1,6 @@
+Flask #frontend
+pandas #backend
+numpy #backend
+plotly #visualization
+openpyxl # backend
+xlrd # backend
